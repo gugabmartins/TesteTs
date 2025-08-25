@@ -1,5 +1,6 @@
 var button = document.getElementById("button");
 var text = document.getElementById('paragraph');
+var textOriginal = text.innerHTML;
 button.addEventListener("click", function () {
     text.textContent = "Você clicou no botão!";
     text.style.backgroundColor = "darkgreen";
@@ -7,5 +8,8 @@ button.addEventListener("click", function () {
 });
 var reset = document.getElementById("resetButton");
 reset.addEventListener("click", function () {
-    location.reload();
+    text.textContent = textOriginal;
+    text.style.backgroundColor = "initial";
+    text.style.color = "initial";
 });
+console.log(text);
